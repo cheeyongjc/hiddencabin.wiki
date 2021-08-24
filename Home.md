@@ -14,8 +14,8 @@ List of user stories for each feature and their acceptance criteria, [User Stori
 List of technologies used in this project, [Technologies]
 
 [MVP List]: ./MVP-List
-[Database Schema]: ./Database
-[Backend Routes]: ./Backend
-[Frontend Routes]: ./Frontend
-[User Stories]: ./User
+[Database Schema]: ./Database-Schema
+[Backend Routes]: ./Backend-Routes
+[Frontend Routes]: ./Frontend-Routes
+[User Stories]: ./User-Stories
 [Technologies]: ./Technologies
