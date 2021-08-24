@@ -10,10 +10,11 @@
 | hashed_password | string | NOT NULL | |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
-## Associations
-a `User` has many `Cabins`
-a `User` has many `Bookings`
-a `User` has many `Reviews`
+
+Associations
+ * a `User` has many `Cabins`
+ * a `User` has many `Bookings`
+ * a `User` has many `Reviews`
 
 ## Cabins
 | column name | data type | details | key |
@@ -27,10 +28,11 @@ a `User` has many `Reviews`
 | description| text| NOT NULL | |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
-## Associations
-`Cabins` has many `Bookings`
-`Cabins` has many `Reviews`
-`Cabins` belongs to `Users`
+
+Associations
+ * `Cabins` has many `Bookings`
+ * `Cabins` has many `Reviews`
+ * `Cabins` belongs to `Users`
 
 ## Bookings
 | column name | data type | details | key |
@@ -42,9 +44,10 @@ a `User` has many `Reviews`
 | checkout | date | NOT NULL | |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
-## Associations
-`Bookings` belongs to `Users`
-`Bookings` belongs to `Cabins`
+
+Associations
+ * `Bookings` belongs to `Users`
+ * `Bookings` belongs to `Cabins`
 
 ## Reviewss
 | column name | data type | details | key |
@@ -55,6 +58,7 @@ a `User` has many `Reviews`
 | comment | text | NOT NULL | |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
-## Associations
-`Reviews` belongs to `Users`
-`Reviews` belongs to `Cabins`
+
+Associations
+ * `Reviews` belongs to `Users`
+ * `Reviews` belongs to `Cabins`
