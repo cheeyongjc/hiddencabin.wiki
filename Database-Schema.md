@@ -49,7 +49,7 @@ Associations
  * `Bookings` belongs to `Users`
  * `Bookings` belongs to `Cabins`
 
-## Reviewss
+## Reviews
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
