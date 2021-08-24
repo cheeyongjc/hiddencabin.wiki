@@ -19,7 +19,7 @@ a `User` has many `Reviews`
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
-| hostId | integer | NOT NULL | |
+| hostId | integer | NOT NULL | FK |
 | name | string | NOT NULL | |
 | price | integer | NOT NULL | |
 | guests | integer | NOT NULL | |
@@ -36,8 +36,8 @@ a `User` has many `Reviews`
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
-| userId | integer | NOT NULL | |
-| cabinId | integer | NOT NULL | |
+| userId | integer | NOT NULL | FK |
+| cabinId | integer | NOT NULL | FK |
 | checkin | date | NOT NULL | |
 | checkout | date | NOT NULL | |
 | created_at | timestamp | NOT NULL | |
@@ -50,8 +50,8 @@ a `User` has many `Reviews`
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
-| userId | integer | NOT NULL | |
-| cabinId | integer | NOT NULL | |
+| userId | integer | NOT NULL | FK |
+| cabinId | integer | NOT NULL | FK |
 | comment | text | NOT NULL | |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
