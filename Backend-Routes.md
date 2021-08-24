@@ -34,6 +34,13 @@ A logged in user can `GET` any comments from the database:
 | /api/reviews/cabins/:id | `GET` | request all reviews for a Cabin |
 | /api/reviews/:id | `GET` | request a review with id |
 
+A logged in user can `POST`, `PUT`, `DELETE` a Review belonging to that user:
+| Path | HTTP Verb | Description |
+| ----------- | --------- | ------- |
+| /api/reviews/cabins/:id | `POST` | create a new Review |
+| /api/reviews/:id | `PUT` | update a Review | 
+| /api/reviews/:id | `DELETE | delete a Review |
+
 ## Users
 A logged in user can view their profile:
 | Path | HTTP Verb | Description |
