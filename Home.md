@@ -5,7 +5,7 @@ List of minimal viable product features, [MVP List]
 ## Database Schema
 Schema of the PostgreSQL database, [Database Schema]
 ## API Documentation
-Routes that use AJAX requests and return JSON objects from the database, [Backend-Routes]
+Routes that use AJAX requests and return JSON objects from the database, [Backend Routes]
 ## Frontend Routes
 Routes that return an HTML page that users can see and interact with, [Frontend Routes]
 ## User Stories
@@ -15,7 +15,7 @@ List of technologies used in this project, [Technologies]
 
 [MVP-List]: ./MVP-List
 [Database Schema]: ./Database-Schema
-[Backend-Routes]: ./Backend-Routes
-[Frontend-Routes]: ./Frontend-Routes
-[User-Stories]: ./User-Stories
+[Backend Routes]: ./Backend-Routes
+[Frontend Routes]: ./Frontend-Routes
+[User Stories]: ./User-Stories
 [Technologies]: ./Technologies
