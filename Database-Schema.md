@@ -55,7 +55,7 @@ Associations
 | id | integer | NOT NULL | PK |
 | userId | integer | NOT NULL | FK |
 | cabinId | integer | NOT NULL | FK |
-| comment | text | NOT NULL | |
+| review | text | NOT NULL | |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 
