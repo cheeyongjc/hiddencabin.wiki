@@ -39,7 +39,7 @@ A logged in user can `POST`, `PUT`, `DELETE` a Review belonging to that user:
 | ----------- | --------- | ------- |
 | /api/reviews/cabins/:id | `POST` | create a new Review |
 | /api/reviews/:id | `PUT` | update a Review | 
-| /api/reviews/:id | `DELETE | delete a Review |
+| /api/reviews/:id | `DELETE` | delete a Review |
 
 ## Users
 A logged in user can view their profile:
